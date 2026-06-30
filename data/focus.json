@@ -1,0 +1,65 @@
+[
+  {
+    "id": "f1",
+    "userId": "demo-user",
+    "duration": 25,
+    "date": "2026-06-28",
+    "type": "pomodoro",
+    "createdAt": "2026-06-28T07:15:54.739Z",
+    "updatedAt": "2026-06-28T07:15:54.739Z"
+  },
+  {
+    "id": "f2",
+    "userId": "demo-user",
+    "duration": 25,
+    "date": "2026-06-28",
+    "type": "pomodoro",
+    "createdAt": "2026-06-28T07:15:54.740Z",
+    "updatedAt": "2026-06-28T07:15:54.740Z"
+  },
+  {
+    "id": "f3",
+    "userId": "demo-user",
+    "duration": 25,
+    "date": "2026-06-28",
+    "type": "pomodoro",
+    "createdAt": "2026-06-28T07:15:54.740Z",
+    "updatedAt": "2026-06-28T07:15:54.740Z"
+  },
+  {
+    "id": "f4",
+    "userId": "demo-user",
+    "duration": 25,
+    "date": "2026-06-28",
+    "type": "pomodoro",
+    "createdAt": "2026-06-28T07:15:54.741Z",
+    "updatedAt": "2026-06-28T07:15:54.741Z"
+  },
+  {
+    "id": "f5",
+    "userId": "demo-user",
+    "duration": 25,
+    "date": "2026-06-27",
+    "type": "pomodoro",
+    "createdAt": "2026-06-28T07:15:54.741Z",
+    "updatedAt": "2026-06-28T07:15:54.741Z"
+  },
+  {
+    "id": "f6",
+    "userId": "demo-user",
+    "duration": 25,
+    "date": "2026-06-27",
+    "type": "pomodoro",
+    "createdAt": "2026-06-28T07:15:54.742Z",
+    "updatedAt": "2026-06-28T07:15:54.742Z"
+  },
+  {
+    "id": "f7",
+    "userId": "demo-user",
+    "duration": 25,
+    "date": "2026-06-27",
+    "type": "pomodoro",
+    "createdAt": "2026-06-28T07:15:54.743Z",
+    "updatedAt": "2026-06-28T07:15:54.743Z"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "demo-user",
+    "email": "demo@lifesaver.ai",
+    "password": "cc3e104e1a813bfb841ed53854e771dab71c881f8e7e2eee60e8f28027e0e32b",
+    "name": "Alex Morgan",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Felix",
+    "plan": "Pro",
+    "xp": 6840,
+    "createdAt": "2024-01-01T00:00:00Z",
+    "updatedAt": "2026-06-28T07:15:54.726Z"
+  },
+  {
+    "email": "google-user@example.com",
+    "password": "640eb18466e1fe293cee70252a506c4830df8f7b4b9b8de6033e2d3c67e22b71",
+    "name": "Google User",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=google-user@example.com",
+    "plan": "free",
+    "xp": 0,
+    "createdAt": "2026-06-28T07:16:42.339Z",
+    "id": "mqxgh0iren6tzxgut",
+    "updatedAt": "2026-06-28T07:16:42.339Z"
+  }
+]

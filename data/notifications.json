@@ -1,0 +1,32 @@
+[
+  {
+    "id": "n1",
+    "userId": "demo-user",
+    "title": "Q4 Report deadline approaching",
+    "message": "Only 2 hours left to complete",
+    "type": "urgent",
+    "read": false,
+    "createdAt": "2026-06-28T07:15:54.746Z",
+    "updatedAt": "2026-06-28T07:15:54.746Z"
+  },
+  {
+    "id": "n2",
+    "userId": "demo-user",
+    "title": "Energy Pattern Detected",
+    "message": "Peak focus time: 9-11 AM",
+    "type": "insight",
+    "read": false,
+    "createdAt": "2026-06-28T07:15:54.746Z",
+    "updatedAt": "2026-06-28T07:15:54.746Z"
+  },
+  {
+    "id": "n3",
+    "userId": "demo-user",
+    "title": "New Achievement",
+    "message": "You earned Week Warrior!",
+    "type": "achievement",
+    "read": false,
+    "createdAt": "2026-06-28T07:15:54.746Z",
+    "updatedAt": "2026-06-28T07:15:54.747Z"
+  }
+]

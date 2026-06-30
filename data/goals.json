@@ -1,0 +1,32 @@
+[
+  {
+    "id": "g1",
+    "userId": "demo-user",
+    "title": "Complete Project Alpha",
+    "type": "weekly",
+    "progress": 85,
+    "target": 100,
+    "createdAt": "2026-06-28T07:15:54.733Z",
+    "updatedAt": "2026-06-28T07:15:54.733Z"
+  },
+  {
+    "id": "g2",
+    "userId": "demo-user",
+    "title": "Read 2 Books",
+    "type": "monthly",
+    "progress": 50,
+    "target": 2,
+    "createdAt": "2026-06-28T07:15:54.734Z",
+    "updatedAt": "2026-06-28T07:15:54.734Z"
+  },
+  {
+    "id": "g3",
+    "userId": "demo-user",
+    "title": "Exercise 5 Days",
+    "type": "weekly",
+    "progress": 60,
+    "target": 5,
+    "createdAt": "2026-06-28T07:15:54.735Z",
+    "updatedAt": "2026-06-28T07:15:54.735Z"
+  }
+]

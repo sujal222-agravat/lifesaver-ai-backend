@@ -1,0 +1,20 @@
+[
+  {
+    "id": "c1",
+    "userId": "demo-user",
+    "message": "Hello",
+    "response": "Hello! I am your AI Productivity Coach. How can I help you today?",
+    "type": "ai",
+    "createdAt": "2026-06-28T07:15:54.743Z",
+    "updatedAt": "2026-06-28T07:15:54.743Z"
+  },
+  {
+    "id": "c2",
+    "userId": "demo-user",
+    "message": "I have 3 hours left, what should I do?",
+    "response": "I recommend focusing on your Q4 Financial Report first - it has the highest priority score. Then tackle the Client Presentation Slides.",
+    "type": "ai",
+    "createdAt": "2026-06-28T07:15:54.743Z",
+    "updatedAt": "2026-06-28T07:15:54.744Z"
+  }
+]

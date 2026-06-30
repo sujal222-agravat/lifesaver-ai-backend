@@ -1,0 +1,63 @@
+[
+  {
+    "id": "e1",
+    "userId": "demo-user",
+    "title": "Morning Focus Block",
+    "time": "9:00",
+    "date": "2026-06-28",
+    "type": "focus",
+    "createdAt": "2026-06-28T07:15:54.735Z",
+    "updatedAt": "2026-06-28T07:15:54.735Z"
+  },
+  {
+    "id": "e2",
+    "userId": "demo-user",
+    "title": "Team Standup",
+    "time": "11:00",
+    "date": "2026-06-28",
+    "type": "meeting",
+    "active": true,
+    "createdAt": "2026-06-28T07:15:54.736Z",
+    "updatedAt": "2026-06-28T07:15:54.736Z"
+  },
+  {
+    "id": "e3",
+    "userId": "demo-user",
+    "title": "Lunch Break",
+    "time": "13:00",
+    "date": "2026-06-28",
+    "type": "break",
+    "createdAt": "2026-06-28T07:15:54.737Z",
+    "updatedAt": "2026-06-28T07:15:54.737Z"
+  },
+  {
+    "id": "e4",
+    "userId": "demo-user",
+    "title": "Deep Work: Q4 Report",
+    "time": "14:00",
+    "date": "2026-06-28",
+    "type": "focus",
+    "createdAt": "2026-06-28T07:15:54.737Z",
+    "updatedAt": "2026-06-28T07:15:54.737Z"
+  },
+  {
+    "id": "e5",
+    "userId": "demo-user",
+    "title": "Client Call",
+    "time": "16:00",
+    "date": "2026-06-28",
+    "type": "meeting",
+    "createdAt": "2026-06-28T07:15:54.738Z",
+    "updatedAt": "2026-06-28T07:15:54.738Z"
+  },
+  {
+    "id": "e6",
+    "userId": "demo-user",
+    "title": "Review & Plan",
+    "time": "17:30",
+    "date": "2026-06-28",
+    "type": "planning",
+    "createdAt": "2026-06-28T07:15:54.739Z",
+    "updatedAt": "2026-06-28T07:15:54.739Z"
+  }
+]

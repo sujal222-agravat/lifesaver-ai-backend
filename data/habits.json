@@ -1,0 +1,65 @@
+[
+  {
+    "id": "h1",
+    "userId": "demo-user",
+    "name": "Water Intake",
+    "target": 8,
+    "unit": "glasses",
+    "icon": "fa-glass-water",
+    "completions": [
+      "2026-06-28",
+      "2026-06-27"
+    ],
+    "streak": 2,
+    "createdAt": "2026-06-28T07:15:54.731Z",
+    "updatedAt": "2026-06-28T07:15:54.731Z"
+  },
+  {
+    "id": "h2",
+    "userId": "demo-user",
+    "name": "Reading",
+    "target": 30,
+    "unit": "minutes",
+    "icon": "fa-book",
+    "completions": [
+      "2026-06-28",
+      "2026-06-27",
+      "2026-06-26"
+    ],
+    "streak": 3,
+    "createdAt": "2026-06-28T07:15:54.731Z",
+    "updatedAt": "2026-06-28T07:15:54.731Z"
+  },
+  {
+    "id": "h3",
+    "userId": "demo-user",
+    "name": "Exercise",
+    "target": 50,
+    "unit": "minutes",
+    "icon": "fa-dumbbell",
+    "completions": [
+      "2026-06-28",
+      "2026-06-27"
+    ],
+    "streak": 2,
+    "createdAt": "2026-06-28T07:15:54.732Z",
+    "updatedAt": "2026-06-28T07:15:54.732Z"
+  },
+  {
+    "id": "h4",
+    "userId": "demo-user",
+    "name": "Sleep",
+    "target": 8,
+    "unit": "hours",
+    "icon": "fa-moon",
+    "completions": [
+      "2026-06-28",
+      "2026-06-27",
+      "2026-06-26",
+      "2026-06-25"
+    ],
+    "streak": 4,
+    "createdAt": "2026-06-28T07:15:54.733Z",
+    "updatedAt": "2026-06-28T07:15:54.733Z"
+  }
+]

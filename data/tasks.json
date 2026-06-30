@@ -1,0 +1,126 @@
+[
+  {
+    "id": "t1",
+    "userId": "demo-user",
+    "title": "Complete Q4 Financial Report",
+    "description": "Finalize quarterly report with revenue analysis",
+    "category": "Finance",
+    "priority": "critical",
+    "deadline": "2026-06-28T09:15:54.726Z",
+    "estimatedDuration": 180,
+    "difficulty": "hard",
+    "completed": false,
+    "tags": [
+      "finance",
+      "urgent"
+    ],
+    "createdAt": "2026-06-28",
+    "updatedAt": "2026-06-28T07:15:54.726Z"
+  },
+  {
+    "id": "t2",
+    "userId": "demo-user",
+    "title": "Client Presentation Slides",
+    "description": "Prepare slides for client meeting",
+    "category": "Sales",
+    "priority": "high",
+    "deadline": "2026-06-29",
+    "estimatedDuration": 120,
+    "difficulty": "medium",
+    "completed": false,
+    "tags": [
+      "sales",
+      "presentation"
+    ],
+    "createdAt": "2026-06-28",
+    "updatedAt": "2026-06-28T07:15:54.727Z"
+  },
+  {
+    "id": "t3",
+    "userId": "demo-user",
+    "title": "Review Team Code PRs",
+    "description": "Review and approve pull requests",
+    "category": "Engineering",
+    "priority": "medium",
+    "deadline": "2026-06-30",
+    "estimatedDuration": 90,
+    "difficulty": "medium",
+    "completed": false,
+    "tags": [
+      "engineering",
+      "code"
+    ],
+    "createdAt": "2026-06-28",
+    "updatedAt": "2026-06-28T07:15:54.727Z"
+  },
+  {
+    "id": "t4",
+    "userId": "demo-user",
+    "title": "Update Documentation",
+    "description": "Update API documentation",
+    "category": "Documentation",
+    "priority": "low",
+    "deadline": "2026-07-05T07:15:54.726Z",
+    "estimatedDuration": 60,
+    "difficulty": "easy",
+    "completed": false,
+    "tags": [
+      "docs"
+    ],
+    "createdAt": "2026-06-28",
+    "updatedAt": "2026-06-28T07:15:54.728Z"
+  },
+  {
+    "id": "t5",
+    "userId": "demo-user",
+    "title": "Organize Email Inbox",
+    "description": "Clean up and organize emails",
+    "category": "Admin",
+    "priority": "low",
+    "deadline": "2026-07-05T07:15:54.726Z",
+    "estimatedDuration": 45,
+    "difficulty": "easy",
+    "completed": false,
+    "tags": [
+      "admin"
+    ],
+    "createdAt": "2026-06-28",
+    "updatedAt": "2026-06-28T07:15:54.729Z"
+  },
+  {
+    "id": "t6",
+    "userId": "demo-user",
+    "title": "Morning Standup",
+    "description": "Daily team standup",
+    "category": "Engineering",
+    "priority": "medium",
+    "deadline": "2026-06-28",
+    "estimatedDuration": 30,
+    "difficulty": "easy",
+    "completed": true,
+    "completedAt": "2026-06-28",
+    "tags": [
+      "meeting"
+    ],
+    "createdAt": "2026-06-28",
+    "updatedAt": "2026-06-28T07:15:54.729Z"
+  },
+  {
+    "id": "t7",
+    "userId": "demo-user",
+    "title": "Water plants",
+    "description": "Water office plants",
+    "category": "Personal",
+    "priority": "low",
+    "deadline": "2026-06-28",
+    "estimatedDuration": 10,
+    "difficulty": "easy",
+    "completed": true,
+    "completedAt": "2026-06-28",
+    "tags": [
+      "personal"
+    ],
+    "createdAt": "2026-06-28",
+    "updatedAt": "2026-06-28T07:15:54.730Z"
+  }
+]
